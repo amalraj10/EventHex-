@@ -20,7 +20,7 @@ export default function Login() {
   return (
     <div className="min-h-screen flex flex-col lg:flex-row">
       {/* Left Side - Hero Section */}
-      <div className="relative flex-1 bg-[#0f172a] overflow-hidden min-h-[400px] lg:min-h-screen">
+      <div className="relative flex-1 bg-[#0f172a] overflow-hidden min-h-[300px] sm:min-h-[400px] lg:min-h-screen">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -38,22 +38,22 @@ export default function Login() {
         <div className="absolute left-0 top-32 w-[300px] h-[300px] rounded-full bg-[#60a5fa] opacity-20 blur-[80px]" />
 
         {/* Content */}
-        <div className="relative z-10 flex flex-col gap-16 p-8 lg:p-16 pt-12 lg:pt-16">
+        <div className="relative z-10 flex flex-col gap-8 sm:gap-12 lg:gap-16 p-4 sm:p-6 md:p-8 lg:p-16 pt-8 sm:pt-12 lg:pt-16">
           {/* Logo */}
           <img
             src={logo}
             alt="EventHex"
-            className="w-[220px] lg:w-[280px] h-auto"
+            className="w-[180px] sm:w-[200px] md:w-[220px] lg:w-[280px] h-auto"
           />
 
           {/* Headlines */}
-          <div className="flex flex-col gap-6 max-w-[600px]">
-            <h1 className="text-white font-sans text-[42px] sm:text-[52px] lg:text-[64px] font-bold leading-[1.1] tracking-tight">
+          <div className="flex flex-col gap-4 sm:gap-6 max-w-[600px]">
+            <h1 className="text-white font-sans text-[28px] sm:text-[42px] md:text-[52px] lg:text-[64px] font-bold leading-[1.1] tracking-tight">
               Engage, Inspire
               <br />
               Inform With Ai
             </h1>
-            <h2 className="text-white/90 font-sans text-[28px] sm:text-[36px] lg:text-[44px] font-normal leading-[1.15] tracking-tight">
+            <h2 className="text-white/90 font-sans text-[18px] sm:text-[28px] md:text-[36px] lg:text-[44px] font-normal leading-[1.15] tracking-tight">
               AI-Based Real-Time
               <br />
               Content Summarisation
@@ -63,8 +63,8 @@ export default function Login() {
       </div>
 
       {/* Right Side - Login Form */}
-      <div className="flex-1 bg-white flex flex-col items-center justify-center p-8 lg:p-20 relative">
-        <div className="w-full max-w-[420px] flex flex-col gap-10">
+      <div className="flex-1 bg-white flex flex-col items-center justify-center p-4 sm:p-6 md:p-8 lg:p-20 relative">
+        <div className="w-full max-w-[320px] sm:max-w-[380px] md:max-w-[420px] flex flex-col gap-6 sm:gap-8 md:gap-10">
           {/* Intro */}
           <div className="flex flex-col gap-3">
             <h2 className="text-[#0f172a] font-sans text-[34px] lg:text-[38px] font-bold leading-[1.1]">

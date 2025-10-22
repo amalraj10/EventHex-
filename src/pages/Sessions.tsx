@@ -27,12 +27,12 @@ const Sessions = () => {
 
       <PageContainer>
         {/* Header Section */}
-        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-8 gap-4">
+        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-6 sm:mb-8 gap-4">
           <div>
-            <h1 className="text-2xl sm:text-3xl font-semibold text-gray-900 mb-2">
+            <h1 className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-900 mb-2">
               Assigned Sessions
             </h1>
-            <p className="text-gray-500 text-sm sm:text-base">
+            <p className="text-gray-500 text-xs sm:text-sm md:text-base">
               Manage and monitor your active recording sessions.
             </p>
           </div>

@@ -11,7 +11,7 @@ const SessionVisualization = ({
 }: SessionVisualizationProps) => {
   return (
     <div
-      className="relative w-full max-w-4xl mx-auto rounded-3xl mb-6 sm:mb-8 overflow-hidden h-56 sm:h-72 md:h-80 lg:h-[400px]"
+      className="relative w-full max-w-xs sm:max-w-sm md:max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto rounded-2xl sm:rounded-3xl mb-4 sm:mb-6 md:mb-8 overflow-hidden h-48 sm:h-56 md:h-72 lg:h-80 xl:h-[400px]"
       style={{
         background: "linear-gradient(135deg, #dbeafe 0%, #FFFFFF 100%)",
         border: "1px solid #e0e7ff",
@@ -20,10 +20,8 @@ const SessionVisualization = ({
       {/* White circular layer - exact white color */}
       <div className="absolute inset-0 flex items-center justify-center z-10">
         <div
-          className="rounded-full"
+          className="rounded-full w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-44 lg:h-44 xl:w-[170px] xl:h-[170px]"
           style={{
-            width: "170px",
-            height: "170px",
             backgroundColor: "#FFFFFF",
           }}
         />

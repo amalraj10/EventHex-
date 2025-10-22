@@ -11,11 +11,11 @@ const Header = () => {
   };
 
   return (
-    <header className="border-b border-border bg-background px-6 py-4">
+    <header className="border-b border-border bg-background px-3 sm:px-4 md:px-6 lg:px-8 py-3 sm:py-4">
       <div className="flex items-center justify-between">
         <Logo onClick={handleLogoClick} />
         <button className="p-2 hover:bg-accent rounded-lg transition-colors">
-          <Globe className="w-5 h-5 text-muted-foreground" />
+          <Globe className="w-4 h-4 sm:w-5 sm:h-5 text-muted-foreground" />
         </button>
       </div>
     </header>
